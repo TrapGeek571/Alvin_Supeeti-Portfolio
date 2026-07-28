@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projects — Alvin Supeeti</title>
+<meta name="description" content="A showcase of projects by Alvin Supeeti spanning Python, C++, Java, web development and cybersecurity.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%230b0c0e%22/><text x=%2250%22 y=%2266%22 font-size=%2260%22 text-anchor=%22middle%22 fill=%22%23f6f2e9%22 font-family=%22monospace%22>A</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="nav-brand"><span class="dot"></span> ALVIN SUPEETI</a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html#about">About</a>
+      <a href="index.html#skills">Skills</a>
+      <a href="projects.html" class="active">Projects</a>
+      <a href="index.html#contact">Contact</a>
+    </div>
+    <a href="index.html#contact" class="nav-cta">Get in touch</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">MENU</button>
+  </div>
+</nav>
+
+<header class="page-hero">
+  <div class="container">
+    <div class="eyebrow">ARCHIVE // ALL PROJECTS</div>
+    <h1>Things I've built (and broken, on purpose).</h1>
+    <p>
+      A mix of practice projects and applied ideas across Python, C++, Java, web
+      development and cybersecurity. Some are polished, some are still in progress —
+      all of them taught me something.
+    </p>
+
+    <div class="filter-row" id="filterRow">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="python">Python</button>
+      <button class="filter-btn" data-filter="web">Web Dev</button>
+      <button class="filter-btn" data-filter="security">Cybersecurity</button>
+      <button class="filter-btn" data-filter="cpp">C++ / Java</button>
+    </div>
+  </div>
+</header>
+
+<div class="container">
+  <div class="projects-grid" id="projectsGrid">
+
+    <div class="card" data-tags="python web">
+      <div class="card-media"><span class="glyph">☀</span></div>
+      <div class="card-top"><span class="idx">01</span><span class="status live">Live</span></div>
+      <div class="card-body">
+        <h3>Weather Dashboard</h3>
+        <p>A weather lookup app that pulls live conditions and short-term forecasts for
+        any city, with a clean, readable display of temperature, wind and humidity.</p>
+        <div class="tags">
+          <span class="tag-pill">Python</span>
+          <span class="tag-pill">REST API</span>
+          <span class="tag-pill">Tkinter</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>2025</span><a href="#">View details →</a></div>
+    </div>
+
+    <div class="card" data-tags="python cpp">
+      <div class="card-media"><span class="glyph">÷</span></div>
+      <div class="card-top"><span class="idx">02</span><span class="status live">Live</span></div>
+      <div class="card-body">
+        <h3>Calculator Suite</h3>
+        <p>A multi-mode calculator supporting standard, scientific and unit-conversion
+        operations, built to compare implementations across two languages.</p>
+        <div class="tags">
+          <span class="tag-pill">Python</span>
+          <span class="tag-pill">C++</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>2024</span><a href="#">View details →</a></div>
+    </div>
+
+    <div class="card" data-tags="web">
+      <div class="card-media"><span class="glyph">▤</span></div>
+      <div class="card-top"><span class="idx">03</span><span class="status live">Live</span></div>
+      <div class="card-body">
+        <h3>E-Commerce Storefront</h3>
+        <p>A responsive online store concept with product filtering, a shopping cart,
+        and a multi-step checkout flow, built mobile-first.</p>
+        <div class="tags">
+          <span class="tag-pill">HTML</span>
+          <span class="tag-pill">CSS</span>
+          <span class="tag-pill">JavaScript</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>2025</span><a href="#">View details →</a></div>
+    </div>
+
+    <div class="card" data-tags="python security">
+      <div class="card-media"><span class="glyph">🔒</span></div>
+      <div class="card-top"><span class="idx">04</span><span class="status">In Progress</span></div>
+      <div class="card-body">
+        <h3>Secure Password Vault</h3>
+        <p>An encrypted password manager with local-only storage, strong key
+        derivation, and a master-password unlock flow.</p>
+        <div class="tags">
+          <span class="tag-pill">Python</span>
+          <span class="tag-pill">Cryptography</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>2026</span><a href="#">View details →</a></div>
+    </div>
+
+    <div class="card" data-tags="python security">
+      <div class="card-media"><span class="glyph">◎</span></div>
+      <div class="card-top"><span class="idx">05</span><span class="status">In Progress</span></div>
+      <div class="card-body">
+        <h3>Network Port Scanner</h3>
+        <p>A lightweight scanner for mapping open ports and identifying running
+        services on a target host, built for learning network security fundamentals.</p>
+        <div class="tags">
+          <span class="tag-pill">Python</span>
+          <span class="tag-pill">Sockets</span>
+          <span class="tag-pill">Security</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>2026</span><a href="#">View details →</a></div>
+    </div>
+
+    <div class="card" data-tags="cpp">
+      <div class="card-media"><span class="glyph">☑</span></div>
+      <div class="card-top"><span class="idx">06</span><span class="status live">Live</span></div>
+      <div class="card-body">
+        <h3>Task Manager CLI</h3>
+        <p>A command-line task tracker with priorities, due dates and persistent
+        storage, written to explore clean object-oriented design.</p>
+        <div class="tags">
+          <span class="tag-pill">Java</span>
+          <span class="tag-pill">OOP</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>2024</span><a href="#">View details →</a></div>
+    </div>
+
+    <div class="card" data-tags="web python">
+      <div class="card-media"><span class="glyph">✎</span></div>
+      <div class="card-top"><span class="idx">07</span><span class="status">In Progress</span></div>
+      <div class="card-body">
+        <h3>Campus Hub</h3>
+        <p>A student-focused web app with a marketplace for buying and selling
+        items and a lost &amp; found board, built with Django.</p>
+        <div class="tags">
+          <span class="tag-pill">Django</span>
+          <span class="tag-pill">Python</span>
+          <span class="tag-pill">Web Dev</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>2026</span><a href="#">View details →</a></div>
+    </div>
+
+    <div class="card" data-tags="cpp">
+      <div class="card-media"><span class="glyph">▦</span></div>
+      <div class="card-top"><span class="idx">08</span><span class="status live">Live</span></div>
+      <div class="card-body">
+        <h3>Memory-Safe Data Structures</h3>
+        <p>A hand-rolled library of linked lists, stacks and hash maps in C++, built
+        to sharpen memory management and pointer discipline.</p>
+        <div class="tags">
+          <span class="tag-pill">C++</span>
+          <span class="tag-pill">DSA</span>
+        </div>
+      </div>
+      <div class="card-foot"><span>2023</span><a href="#">View details →</a></div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Alvin Supeeti. All rights reserved.</span>
+    <span>Nairobi, Kenya</span>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
