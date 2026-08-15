@@ -23,10 +23,10 @@ document.addEventListener("DOMContentLoaded", () => {
   const typeTarget = document.getElementById("typeTarget");
   if (typeTarget) {
     const roles = [
-      "whoami: python developer_",
-      "whoami: c++ / java engineer_",
-      "whoami: web developer_",
-      "whoami: cybersecurity enthusiast_",
+      "who_am_i: python developer_",
+      "who_am_i: c++ / java engineer_",
+      "who_am_i: web developer_",
+      "who_am_i: cybersecurity enthusiast_",
     ];
     let roleIndex = 0;
     let charIndex = 0;
